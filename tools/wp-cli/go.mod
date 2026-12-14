@@ -1,6 +1,6 @@
 module github.com/shiimanblog/wp-cli
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/JohannesKaufmann/html-to-markdown v1.6.0
@@ -18,6 +18,6 @@ require (
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 )
